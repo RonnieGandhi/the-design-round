@@ -1,4 +1,4 @@
-# System Design & Machine Coding Interview Resources
+# (Free) System Design & Machine Coding Interview Resources
 
 Welcome to the ultimate open-source directory for clearing software engineering interviews at FAANG and top-tier tech companies. This repository indexes hundreds of system design architecture problems, machine coding questions, design patterns, and core concepts.
 
